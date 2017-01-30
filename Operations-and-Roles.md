@@ -32,33 +32,41 @@ Serves a favicon.
 
 ### Enumerations definitions
 **GET /enum**
+
 **POST /enum/<field>** _Admin_
 
 Endpoint for getting and updating enumerations.
 
 ### Asset search
 **GET /search**
+
 **GET /search/*/../***
 
 Search assets. Supports a range of filters and options, including URL arguments 'q' (free-text search/filter), 'start' (index of first asset), 'rows' (number of assets returned), 'sort', 'order' and 'facets'.
 
 ### Direct asset access
 **POST /asset** _Admin, Book, View_
+
 **GET|PUT|DELETE /asset/<asset_id>** _Admin, Book, View_
 
 *404* if asset does not exist (GET only). *400* if asset data is not valid (for PUT and POST).
 
 ### File attachment access
 **GET|POST /file/<asset_id>**
+
 **GET|DELETE /file/<asset_id>/<attachment_id>**
+
 **GET /file/<asset_id>/<attachment_id>/<filename>**
+
 Need _Admin, Book, View_ for DELETE and POST.
 
 Retrieve, upload or delete an attachment. *404* if file does not exist (GET).
 
 ### Future booking access
 **GET /booking/<asset_id>** _Admin, Book, View_
+
 **POST /booking/<asset_id>** _Admin, Book_
+
 **DELETE /booking/<booking_id>** _Admin, Book_
 
 Retrieve bookings for an asset (GET), add a new booking (POST), or delete a booking (DELETE). *400* if an asset if not available for deletion (DELETE). Returns an existing clashing booking if applicable instead of adding a new booking (POST).
