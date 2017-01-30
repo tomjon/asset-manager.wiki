@@ -33,7 +33,7 @@ Serves a favicon.
 ### Enumerations definitions
 **GET /enum**
 
-**POST /enum/<field>** _Admin_
+**POST /enum/<<field>>** _Admin_
 
 Endpoint for getting and updating enumerations.
 
