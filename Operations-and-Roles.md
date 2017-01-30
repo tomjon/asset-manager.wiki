@@ -40,7 +40,7 @@ Endpoint for getting and updating enumerations.
 ### Asset search
 **GET /search**
 
-**GET /search/\*/../\***
+**GET /search/../../..**
 
 Search assets. Supports a range of filters and options, including URL arguments 'q' (free-text search/filter), 'start' (index of first asset), 'rows' (number of assets returned), 'sort', 'order' and 'facets'.
 
