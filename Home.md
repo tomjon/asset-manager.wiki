@@ -4,4 +4,4 @@
 
 ## Other documentation
 
-- *create.sql* SQL database schema
+- [create.sql](../blob/dev/sql/create.sql) SQL database schema
